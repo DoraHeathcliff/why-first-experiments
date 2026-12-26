@@ -1,0 +1,4 @@
+interface:
+  display_name: "先问为什么 · 模型与实验"
+  short_description: "设计模型与实验时抓大放小，定位瓶颈，优先做能改变结论的关键对照"
+  default_prompt: "用 $why-first-experiments 诊断当前系统的短板，说明改动的作用机制，并设计最能区分原因的实验。"
